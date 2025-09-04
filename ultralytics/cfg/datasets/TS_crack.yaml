@@ -1,0 +1,8 @@
+names:
+  0: crack
+
+path: /media/lht/D_Project1/datasets/TS_crack
+# path: H:/code/datasets/TS_dataset5
+test: 
+train: train/images
+val: val/images
